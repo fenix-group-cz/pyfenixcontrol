@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- The repository moved to [fenix-group-cz/pyfenixcontrol](https://github.com/fenix-group-cz/pyfenixcontrol). The project links and the CI badge point to the new address; the old address redirects.
+
 ## [0.5.1] - 2026-11-10
 
 ### Fixed

@@ -27,10 +27,10 @@ classifiers = [
 dependencies = ["aiohttp>=3.9.0"]
 
 [project.urls]
-Homepage = "https://github.com/baracudaz/pyfenixcontrol"
-Source = "https://github.com/baracudaz/pyfenixcontrol"
-Issues = "https://github.com/baracudaz/pyfenixcontrol/issues"
-Changelog = "https://github.com/baracudaz/pyfenixcontrol/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/fenix-group-cz/pyfenixcontrol"
+Source = "https://github.com/fenix-group-cz/pyfenixcontrol"
+Issues = "https://github.com/fenix-group-cz/pyfenixcontrol/issues"
+Changelog = "https://github.com/fenix-group-cz/pyfenixcontrol/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [
